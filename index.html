@@ -16,11 +16,16 @@
     <nav aria-label="Main navigation">
       <a href="#about" class="nav-link active" data-target="about">About</a>
       <a href="#activities" class="nav-link" data-target="activities">Activities</a>
+      <a href="#scores" class="nav-link" data-target="scores">Project Scores</a>
+      <a href="#documentation" class="nav-link" data-target="documentation">Project Documentation</a>
+      <!-- Change this link to your project's GitHub page -->
+      <a href="https://github.com/kyletagoon/invenPOS" class="nav-link nav-external" target="_blank" rel="noopener">Project GitHub &#8599;</a>
     </nav>
   </div>
 </header>
- 
+
 <main>
+
     <section id="about" class="section">
     <div class="container about-grid">
       <div class="about-photo">
@@ -37,13 +42,13 @@
           in this output I've used HTML, CSS, and JavaScript.
         </p>
         <p>
-          Outside of class, I enjoy playing online games, 
-          keeping up with emerging technologies, and researching topics 
-          that push me to keep learning. My long-term goal is to work in 
-          AI engineering, explore Machine Learning, Deep Learning, Neural Networks, 
+          Outside of class, I enjoy playing online games,
+          keeping up with emerging technologies, and researching topics
+          that push me to keep learning. My long-term goal is to work in
+          AI engineering, explore Machine Learning, Deep Learning, Neural Networks,
           and eventually Quantum Computing.
         </p>
-        
+
         <p class="skills-label">Languages Used</p>
         <p class="skills-line">HTML, CSS, JavaScript</p>
       </div>
@@ -54,16 +59,32 @@
     <div class="container">
       <h2>Activities</h2>
       <p class="section-intro">This section is the records of tasks given such as laboratory work, quizzes, and examination. </p>
-      
+
       <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter activities">
         <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All Activities</button>
       </div>
- 
+
       <div class="log-grid" id="logGrid">
       </div>
     </div>
   </section>
- 
+
+  <section id="scores" class="section">
+    <div class="container">
+      <h2>Project Scores</h2>
+      <p class="section-intro">Scores and results for each project. Select a card to view its photos and score.</p>
+      <div class="log-grid" id="scoresGrid"></div>
+    </div>
+  </section>
+
+  <section id="documentation" class="section section-alt">
+    <div class="container">
+      <h2>Project Documentation</h2>
+      <p class="section-intro">Documents for each project. Use the link on a card to view the documentation in a new tab.</p>
+      <div class="log-grid" id="docsGrid"></div>
+    </div>
+  </section>
+
 </main>
 
 <div class="modal-backdrop" id="modalBackdrop">
@@ -76,7 +97,7 @@
   </article>
 </div>
 
-
+<!-- LIGHTBOX (full-size photo view) -->
 <div class="lightbox" id="lightbox">
   <button class="lightbox-close" id="lightboxClose" aria-label="Close full-size photo">&times;</button>
   <img id="lightboxImg" src="" alt="">

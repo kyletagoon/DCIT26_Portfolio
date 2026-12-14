@@ -140,7 +140,7 @@ a{ color: inherit; }
   text-transform: uppercase;
   letter-spacing: .06em;
   color: var(--accent);
-  margin: 20px 0 8px;
+  margin: 20px 0 6px;
 }
 .skills-line{
   display: inline-block;
@@ -417,6 +417,78 @@ a{ color: inherit; }
   padding: 6px 10px;
 }
 .lightbox-close:hover{ color: var(--accent); }
+
+/* ---- Nav: more links + external GitHub link ---- */
+.site-header-inner{ flex-wrap: wrap; gap: 8px 24px; }
+.site-header nav{ flex-wrap: wrap; gap: 8px 22px; }
+.nav-external{ color: var(--accent); }
+.nav-external:hover{ color: var(--ink); }
+
+/* ---- Project Scores + Project Documentation cards ---- */
+.section h2{ font-size: 26px; }
+
+.doc-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.doc-card{
+  background: var(--bg-alt);
+  border: 1px solid var(--gray-300);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.section-alt .doc-card{ background: var(--bg); }
+
+.doc-images{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 2px;
+  background: var(--gray-300);
+}
+.doc-images.single{ grid-template-columns: 1fr; }
+.doc-img{
+  aspect-ratio: 16/10;
+  background: var(--gray-100);
+  border: none;
+  padding: 0;
+  cursor: zoom-in;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.doc-img img{ width: 100%; height: 100%; object-fit: contain; display: block; }
+.doc-img-fallback{ font-size: 11px; color: var(--gray-500); padding: 8px; text-align: center; }
+
+.doc-body{
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.doc-actions{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.doc-btn{
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--gray-300);
+  color: var(--gray-700);
+  text-decoration: none;
+  transition: border-color .15s ease, color .15s ease, opacity .15s ease;
+}
+.doc-btn:hover{ border-color: var(--accent); color: var(--accent); }
+.doc-btn.primary{
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+.doc-btn.primary:hover{ color: var(--bg); opacity: .9; }
 
 @media (max-width: 720px){
   .about-grid{ grid-template-columns: 1fr; }
